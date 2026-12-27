@@ -1,7 +1,7 @@
 {
   "android": {
-    "version": "",
-    "downloadUrl": "",
-    "sha256": ""
+    "version": "1.2.3",
+    "downloadUrl": "https://github.com/haibun-master/weiss-schwarz-collection-version/releases/download/v1.2.3/Weiss-Schwarz-Collection-1.2.3.apk",
+    "sha256": "84342e8353aca0f919c5982d4d3c8421766f738b6cfcbcf670b68af9b87451fc"
   }
 }
